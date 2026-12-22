@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#0B1F4D"/>
+  <circle cx="256" cy="256" r="180"
+          fill="none" stroke="#5B9BFF" stroke-width="8"/>
+  <path d="M256 95 L290 210 L410 256
+           L290 302 L256 417 L222 302
+           L102 256 L222 210 Z"
+        fill="#FFFFFF"/>
+  <circle cx="256" cy="256" r="38" fill="#164EAD"/>
+  <text x="256" y="475"
+        text-anchor="middle"
+        font-family="Arial"
+        font-size="40"
+        font-weight="bold"
+        fill="#FFFFFF">SITEX</text>
+</svg>

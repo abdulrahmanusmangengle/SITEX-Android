@@ -1,0 +1,20 @@
+
+{
+  "name": "SITEX - Scientific Insight Through Exploration",
+  "short_name": "SITEX",
+  "description": "Discovering Beyond Limits. Learning, Research and Discovery.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1F4D",
+  "theme_color": "#0B1F4D",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1F4D">
+  <link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>SITEX - Discovering Beyond Limits</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fd;color:#172747;line-height:1.6}
+header{background:#0B1F4D;color:white;padding:17px 20px;position:sticky;top:0;z-index:10}
+.logo{font-size:27px;font-weight:bold;letter-spacing:2px}
+.tagline{font-size:10px;color:#b9d5ff}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+nav button{background:transparent;color:white;border:1px solid #7895c5;padding:8px 12px;border-radius:7px}
+main{max-width:850px;margin:auto;padding:20px}
+.hero{background:linear-gradient(135deg,#0B1F4D,#164EAD);color:white;padding:32px 23px;border-radius:20px;margin:12px 0 28px}
+.hero small{color:#b9d5ff;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:35px;line-height:1.2;margin:18px 0}
+.hero p{color:#e0eaff}
+.primary{background:white;color:#0B1F4D;border:0;padding:13px 20px;border-radius:8px;font-weight:bold;margin-top:20px}
+h2{color:#0B1F4D;margin:20px 0 8px}
+.intro{color:#627087;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:white;padding:19px;border-radius:15px;border:1px solid #e2eafa;margin-bottom:14px}
+.number{color:#164EAD;font-size:11px;font-weight:bold}
+.card h3{color:#0B1F4D;margin:8px 0}
+.card p{font-size:14px;color:#627087}
+.card button,.back{background:#EAF2FF;color:#164EAD;border:0;padding:10px 13px;border-radius:7px;margin-top:15px;font-weight:bold}
+.about{background:#EAF2FF;padding:20px;border-radius:15px;margin-top:20px}
+.about h3{color:#164EAD;margin:14px 0 5px}
+.page{display:none}
+.page.active{display:block}
+footer{background:#0B1F4D;color:white;text-align:center;padding:25px 15px;margin-top:30px;font-size:12px}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">SITEX</div>
+<div class="tagline">SCIENTIFIC INSIGHT THROUGH EXPLORATION</div>
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('learning')">Learning</button>
+<button onclick="showPage('research')">Research</button>
+<button onclick="showPage('discovery')">Discovery</button>
+<button onclick="showPage('about')">About</button>
+</nav>
+</header>
+
+<main>
+
+<section id="home" class="page active">
+<div class="hero">
+<small>DISCOVERING BEYOND LIMITS.</small>
+<h1>Discover.<br>Learn.<br>Explore.</h1>
+<p>Welcome to SITEX — a world of scientific knowledge, meaningful research and endless discovery.</p>
+<button class="primary" onclick="showPage('learning')">Explore SITEX →</button>
+</div>
+
+<h2>Explore Our World</h2>
+<p class="intro">Knowledge begins with curiosity. Discovery begins with exploration.</p>
+
+<div class="grid">
+<div class="card">
+<div class="number">01 / LEARN</div>
+<h3>Learning</h3>
+<p>Develop scientific understanding through continuous education and exploration.</p>
+<button onclick="showPage('learning')">Explore →</button>
+</div>
+
+<div class="card">
+<div class="number">02 / INVESTIGATE</div>
+<h3>Research</h3>
+<p>Ask meaningful questions, investigate evidence and pursue knowledge.</p>
+<button onclick="showPage('research')">Explore →</button>
+</div>
+
+<div class="card">
+<div class="number">03 / DISCOVER</div>
+<h3>Discovery</h3>
+<p>Explore the natural world and connect science with real life.</p>
+<button onclick="showPage('discovery')">Explore →</button>
+</div>
+
+<div class="card">
+<div class="number">04 / OUR IDENTITY</div>
+<h3>About SITEX</h3>
+<p>Discover our purpose, vision, mission and objectives.</p>
+<button onclick="showPage('about')">Explore →</button>
+</div>
+</div>
+
+<div class="about">
+<h2>Knowledge Without Limits</h2>
+<p>We believe curiosity is the beginning of understanding, research is a path to knowledge, and discovery opens doors to new possibilities.</p>
+</div>
+</section>
+
+<section id="learning" class="page">
+<h2>Learning</h2>
+<p class="intro">Building knowledge through curiosity and education.</p>
+<div class="card">
+<h3>Scientific Education</h3>
+<p>Explore biology, microbiology, chemistry, physics, medical sciences and other scientific disciplines.</p>
+<h3>Continuous Learning</h3>
+<p>Develop a habit of reading, questioning, understanding and applying knowledge.</p>
+<h3>Our Goal</h3>
+<p>To make scientific knowledge understandable, accessible and useful.</p>
+</div>
+<button class="back" onclick="showPage('home')">← Back Home</button>
+</section>
+
+<section id="research" class="page">
+<h2>Research</h2>
+<p class="intro">Seeking answers through systematic investigation and evidence.</p>
+<div class="card">
+<h3>Scientific Investigation</h3>
+<p>Identify problems, formulate questions and investigate possible explanations.</p>
+<h3>Research Development</h3>
+<p>Learn research methods, scientific writing, data interpretation and responsible research practices.</p>
+<h3>Real-World Problems</h3>
+<p>Encourage research that contributes to human knowledge and practical solutions.</p>
+</div>
+<button class="back" onclick="showPage('home')">← Back Home</button>
+</section>
+
+<section id="discovery" class="page">
+<h2>Discovery</h2>
+<p class="intro">Exploring the unknown and understanding the world around us.</p>
+<div class="card">
+<h3>Explore Nature</h3>
+<p>Understand living organisms, microorganisms, ecosystems and the natural environment.</p>
+<h3>New Knowledge</h3>
+<p>Appreciate scientific observations, discoveries and developments.</p>
+<h3>Practical Applications</h3>
+<p>Connect scientific understanding with health, agriculture, industry and everyday life.</p>
+</div>
+<button class="back" onclick="showPage('home')">← Back Home</button>
+</section>
+
+<section id="about" class="page">
+<h2>About SITEX</h2>
+<p class="intro">Scientific Insight Through Exploration.</p>
+<div class="card">
+<h3>Our Vision</h3>
+<p>To encourage a society driven by scientific knowledge, curiosity, research and discovery.</p>
+
+<h3>Our Mission</h3>
+<p>To promote scientific education, exploration and research while encouraging the application of knowledge to real-world challenges.</p>
+
+<h3>Our Objectives</h3>
+<p>
+• Promote scientific understanding.<br>
+• Encourage curiosity and exploration.<br>
+• Support research and knowledge sharing.<br>
+• Connect science with practical applications.<br>
+• Inspire lifelong learning and discovery.
+</p>
+
+<h3>Our Tagline</h3>
+<p><strong>Discovering Beyond Limits.</strong></p>
+</div>
+<button class="back" onclick="showPage('home')">← Back Home</button>
+</section>
+
+</main>
+
+<footer>
+<strong>SITEX</strong><br>
+Scientific Insight Through Exploration<br>
+Discovering Beyond Limits.<br><br>
+Learning | Research | Discovery<br><br>
+© 2026 SITEX. All rights reserved.
+</footer>
+
+<script>
+function showPage(id){
+document.querySelectorAll('.page').forEach(function(page){
+page.classList.remove('active');
+});
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function() {
+    navigator.serviceWorker.register("./sw.js")
+      .then(function() {
+        console.log("SITEX offline support activated.");
+      })
+      .catch(function(error) {
+        console.log("Service worker error:", error);
+      });
+  });
+}
+  </script>
+</body>
+</html>
